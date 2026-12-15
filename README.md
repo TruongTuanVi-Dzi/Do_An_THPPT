@@ -1,84 +1,182 @@
-\# ỨNG DỤNG GIẢI BÀI TOÁN PHƯƠNG PHÁP TÍNH TRÊN MATLAB APP DESIGNER
+<h1>ỨNG DỤNG GIẢI BÀI TOÁN PHƯƠNG PHÁP TÍNH TRÊN MATLAB APP DESIGNER</h1>
 
 
 
-Đồ án cuối môn học \*\*Thực hành Phương pháp tính\*\* — Khoa Điện tử - Viễn thông (FETEL), Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.
+<p>Đồ án cuối môn học <b>Thực hành Phương pháp tính</b> — Khoa Điện tử - Viễn thông (FETEL), Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM.</p>
 
 
 
-Ứng dụng xây dựng giao diện trực quan dạng đa Tab trên nền tảng \*\*MATLAB App Designer\*\*, tích hợp các hàm xử lý toán học độc lập nhằm giải quyết và trực quan hóa đồ thị cho 5 bài toán phương pháp tính cơ bản.
+<p>Ứng dụng xây dựng giao diện trực quan dạng đa Tab trên nền tảng <b>MATLAB App Designer</b>, tích hợp các hàm xử lý toán học độc lập nhằm giải quyết và trực quan hóa đồ thị cho 5 bài toán phương pháp tính cơ bản.</p>
 
 
 
-\---
+<hr>
 
 
 
-\## Thành viên nhóm \& Phân công nhiệm vụ
-
-|STT|Họ và tên|MSSV|Nhiệm vụ đảm nhận|
-
-|:---:|:---|:---:|:---|
-
-|1|Nguyễn Tuấn Khải|24207018|Xây dựng thuật toán \& giao diện Nội suy, Đạo hàm|
-
-|2|Trương Tuấn Vĩ|24207049|Xây dựng thuật toán \& giao diện Tích phân, Giới thiệu nhóm, Tổng hợp báo cáo|
-
-|3|Lê Ái Khanh|24207054|Thiết kế bố cục tổng thể App Designer, Định dạng báo cáo|
-
-|4|Trần Gia Quyền|24207114|Xây dựng thuật toán \& giao diện Tìm nghiệm, Hồi quy|
-
-\---
+<h2>Thành viên nhóm \&amp; Phân công nhiệm vụ</h2>
 
 
 
-\## Các chức năng chính của ứng dụng
+<table>
+
+&#x20; <thead>
+
+&#x20;   <tr>
+
+&#x20;     <th align="center">STT</th>
+
+&#x20;     <th align="left">Họ và tên</th>
+
+&#x20;     <th align="center">MSSV</th>
+
+&#x20;     <th align="left">Nhiệm vụ đảm nhận</th>
+
+&#x20;   </tr>
+
+&#x20; </thead>
+
+&#x20; <tbody>
+
+&#x20;   <tr>
+
+&#x20;     <td align="center">1</td>
+
+&#x20;     <td>Nguyễn Tuấn Khải</td>
+
+&#x20;     <td align="center">24207018</td>
+
+&#x20;     <td>Xây dựng thuật toán \&amp; giao diện Nội suy, Đạo hàm</td>
+
+&#x20;   </tr>
+
+&#x20;   <tr>
+
+&#x20;     <td align="center">2</td>
+
+&#x20;     <td>Trương Tuấn Vĩ</td>
+
+&#x20;     <td align="center">24207049</td>
+
+&#x20;     <td>Xây dựng thuật toán \&amp; giao diện Tích phân, Giới thiệu nhóm, Tổng hợp báo cáo</td>
+
+&#x20;   </tr>
+
+&#x20;   <tr>
+
+&#x20;     <td align="center">3</td>
+
+&#x20;     <td>Lê Ái Khanh</td>
+
+&#x20;     <td align="center">24207054</td>
+
+&#x20;     <td>Thiết kế bố cục tổng thể App Designer, Định dạng báo cáo</td>
+
+&#x20;   </tr>
+
+&#x20;   <tr>
+
+&#x20;     <td align="center">4</td>
+
+&#x20;     <td>Trần Gia Quyền</td>
+
+&#x20;     <td align="center">24207114</td>
+
+&#x20;     <td>Xây dựng thuật toán \&amp; giao diện Tìm nghiệm, Hồi quy</td>
+
+&#x20;   </tr>
+
+&#x20; </tbody>
+
+</table>
 
 
 
-1\. \*\*Giới thiệu nhóm:\*\* Hiển thị thông tin thành viên, bảng phân công nhiệm vụ và tổng quan nội dung đồ án.
-
-2\. \*\*Tìm nghiệm phương trình phi tuyến $f(x) = 0$:\*\*
-
-&#x20;  - Hỗ trợ phương pháp \*\*Chia đôi\*\*, \*\*Lặp đơn\*\*, \*\*Tiếp tuyến (Newton-Raphson)\*\*.
-
-&#x20;  - Xuất nghiệm gần đúng, số lần lặp và vẽ đồ thị hàm số kèm vị trí nghiệm.
-
-3\. \*\*Nội suy đa thức:\*\*
-
-&#x20;  - Hỗ trợ \*\*Nội suy Lagrange\*\* và \*\*Nội suy Newton\*\* (bảng tỷ hiệu).
-
-&#x20;  - Xuất biểu thức đa thức nội suy rút gọn, giá trị nội suy tại điểm cần tìm và vẽ đường cong nội suy qua các điểm mốc.
-
-4\. \*\*Hồi quy bình phương tối thiểu:\*\*
-
-&#x20;  - Hỗ trợ hồi quy \*\*Tuyến tính\*\* ($y = a\_0 + a\_1 x$), \*\*Hàm mũ cơ số $e$\*\* ($y = a e^{bx}$) và \*\*Hàm lũy thừa\*\* ($y = a x^b$).
-
-&#x20;  - Xuất phương trình hồi quy, kết quả dự đoán và biểu diễn đồ thị trực quan.
-
-5\. \*\*Xấp xỉ Đạo hàm cấp 1:\*\*
-
-&#x20;  - Hỗ trợ 2 chế độ nhập liệu: \*\*Nhập bảng $(x, y)$\*\* và \*\*Nhập hàm số $f(x)$\*\*.
-
-&#x20;  - Cài đặt công thức \*\*Sai phân tiến\*\*, \*\*Sai phân lùi\*\*, \*\*Sai phân trung tâm\*\* theo cấp sai số $O(h)$ và $O(h^2)$.
-
-6\. \*\*Xấp xỉ Tích phân xác định:\*\*
-
-&#x20;  - Hỗ trợ 2 chế độ nhập liệu: \*\*Nhập bảng $(x, y)$\*\* và \*\*Nhập hàm số $f(x)$\*\*.
-
-&#x20;  - Cài đặt quy tắc \*\*Hình thang\*\*, \*\*Simpson 1/3\*\* và \*\*Simpson 3/8\*\*, kết hợp tô vùng diện tích tích phân trên đồ thị.
+<hr>
 
 
 
-
-
-\## Cấu trúc thư mục dự án
+<h2>Các chức năng chính của ứng dụng</h2>
 
 
 
-```text
+<ol>
 
-DoAn\_PhuongPhapTinh\_MATLAB/
+&#x20; <li><b>Giới thiệu nhóm:</b> Hiển thị thông tin thành viên, bảng phân công nhiệm vụ và tổng quan nội dung đồ án.</li>
+
+&#x20; <li><b>Tìm nghiệm phương trình phi tuyến <i>f</i>(<i>x</i>) = 0:</b>
+
+&#x20;   <ul>
+
+&#x20;     <li>Hỗ trợ phương pháp <b>Chia đôi</b>, <b>Lặp đơn</b>, <b>Tiếp tuyến (Newton-Raphson)</b>.</li>
+
+&#x20;     <li>Xuất nghiệm gần đúng, số lần lặp và vẽ đồ thị hàm số kèm vị trí nghiệm.</li>
+
+&#x20;   </ul>
+
+&#x20; </li>
+
+&#x20; <li><b>Nội suy đa thức:</b>
+
+&#x20;   <ul>
+
+&#x20;     <li>Hỗ trợ <b>Nội suy Lagrange</b> và <b>Nội suy Newton</b> (bảng tỷ hiệu).</li>
+
+&#x20;     <li>Xuất biểu thức đa thức nội suy rút gọn, giá trị nội suy tại điểm cần tìm và vẽ đường cong nội suy qua các điểm mốc.</li>
+
+&#x20;   </ul>
+
+&#x20; </li>
+
+&#x20; <li><b>Hồi quy bình phương tối thiểu:</b>
+
+&#x20;   <ul>
+
+&#x20;     <li>Hỗ trợ hồi quy <b>Tuyến tính</b> (<i>y</i> = <i>a</i><sub>0</sub> + <i>a</i><sub>1</sub><i>x</i>), <b>Hàm mũ cơ số <i>e</i></b> (<i>y</i> = <i>ae</i><sup><i>bx</i></sup>) và <b>Hàm lũy thừa</b> (<i>y</i> = <i>ax</i><sup><i>b</i></sup>).</li>
+
+&#x20;     <li>Xuất phương trình hồi quy, kết quả dự đoán và biểu diễn đồ thị trực quan.</li>
+
+&#x20;   </ul>
+
+&#x20; </li>
+
+&#x20; <li><b>Xấp xỉ Đạo hàm cấp 1:</b>
+
+&#x20;   <ul>
+
+&#x20;     <li>Hỗ trợ 2 chế độ nhập liệu: <b>Nhập bảng (<i>x</i>, <i>y</i>)</b> và <b>Nhập hàm số <i>f</i>(<i>x</i>)</b>.</li>
+
+&#x20;     <li>Cài đặt công thức <b>Sai phân tiến</b>, <b>Sai phân lùi</b>, <b>Sai phân trung tâm</b> theo cấp sai số <i>O</i>(<i>h</i>) và <i>O</i>(<i>h</i><sup>2</sup>).</li>
+
+&#x20;   </ul>
+
+&#x20; </li>
+
+&#x20; <li><b>Xấp xỉ Tích phân xác định:</b>
+
+&#x20;   <ul>
+
+&#x20;     <li>Hỗ trợ 2 chế độ nhập liệu: <b>Nhập bảng (<i>x</i>, <i>y</i>)</b> và <b>Nhập hàm số <i>f</i>(<i>x</i>)</b>.</li>
+
+&#x20;     <li>Cài đặt quy tắc <b>Hình thang</b>, <b>Simpson 1/3</b> và <b>Simpson 3/8</b>, kết hợp tô vùng diện tích tích phân trên đồ thị.</li>
+
+&#x20;   </ul>
+
+&#x20; </li>
+
+</ol>
+
+
+
+<hr>
+
+
+
+<h2>Cấu trúc thư mục dự án</h2>
+
+
+
+<pre><code>DoAn\_THPPT/
 
 ├── DoAn.mlapp                  # Giao diện chính thiết kế trên MATLAB App Designer
 
@@ -108,31 +206,39 @@ DoAn\_PhuongPhapTinh\_MATLAB/
 
 ├── logo\_fetel.png              # Logo Khoa Điện tử - Viễn thông
 
-└── README.md                   # Tài liệu giới thiệu dự án
-
-```
+└── README.md                   # Tài liệu giới thiệu dự án</code></pre>
 
 
 
-Hướng dẫn cài đặt và chạy chương trình
-
-Yêu cầu môi trường: MATLAB phiên bản R2020b trở lên (khuyến nghị cài đặt thêm Symbolic Math Toolbox để hiển thị đa thức nội suy).
+<hr>
 
 
 
-Tải mã nguồn:
+<h2>Hướng dẫn cài đặt và chạy chương trình</h2>
 
 
 
-Bash
+<ol>
 
-git clone \[https://github.com/TruongTuanVi-Dzi/DoAn\_THPPT.git]
+&#x20; <li><b>Yêu cầu môi trường:</b> MATLAB phiên bản <b>R2020b</b> trở lên (khuyến nghị cài đặt thêm <i>Symbolic Math Toolbox</i> để hiển thị đa thức nội suy).</li>
 
+&#x20; <li><b>Tải mã nguồn:</b>
 
+&#x20;   <pre><code>git clone https://github.com/TruongTuanVi-Dzi/DoAn\_THPPT.git</code></pre>
 
-Khởi chạy ứng dụng:
+&#x20; </li>
 
-Mở MATLAB và chuyển Current Folder về thư mục chứa dự án vừa tải về.
+&#x20; <li><b>Khởi chạy ứng dụng:</b>
 
-Nhấp đúp vào tệp DoAn.mlapp để mở trong App Designer và nhấn Run
+&#x20;   <ul>
+
+&#x20;     <li>Mở MATLAB và chuyển <b>Current Folder</b> về thư mục chứa dự án vừa tải về.</li>
+
+&#x20;     <li>Nhấp đúp vào tệp <code>DoAn.mlapp</code> để mở trong <b>App Designer</b> và nhấn <b>Run</b> (hoặc gõ <code>DoAn</code> trực tiếp tại cửa sổ <b>Command Window</b>).</li>
+
+&#x20;   </ul>
+
+&#x20; </li>
+
+</ol>
 
