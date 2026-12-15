@@ -16,21 +16,17 @@
 
 \## Thành viên nhóm \& Phân công nhiệm vụ
 
+|STT|Họ và tên|MSSV|Nhiệm vụ đảm nhận|
 
+|:---:|:---|:---:|:---|
 
-| STT | Họ và tên | MSSV | Nhiệm vụ đảm nhận |
+|1|Nguyễn Tuấn Khải|24207018|Xây dựng thuật toán \& giao diện Nội suy, Đạo hàm|
 
-| :---: | :--- | :---: | :--- |
+|2|Trương Tuấn Vĩ|24207049|Xây dựng thuật toán \& giao diện Tích phân, Giới thiệu nhóm, Tổng hợp báo cáo|
 
-| 1 | Nguyễn Tuấn Khải | 24207018 | Xây dựng thuật toán \& giao diện Nội suy, Đạo hàm |
+|3|Lê Ái Khanh|24207054|Thiết kế bố cục tổng thể App Designer, Định dạng báo cáo|
 
-| 2 | Trương Tuấn Vĩ | 24207049 | Xây dựng thuật toán \& giao diện Tích phân, Giới thiệu nhóm, Tổng hợp báo cáo |
-
-| 3 | Lê Ái Khanh | 24207054 | Thiết kế bố cục tổng thể App Designer, Định dạng báo cáo |
-
-| 4 | Trần Gia Quyền | 24207114 | Xây dựng thuật toán \& giao diện Tìm nghiệm, Hồi quy |
-
-
+|4|Trần Gia Quyền|24207114|Xây dựng thuật toán \& giao diện Tìm nghiệm, Hồi quy|
 
 \---
 
