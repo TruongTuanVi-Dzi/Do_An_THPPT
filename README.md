@@ -74,8 +74,6 @@
 
 
 
-\---
-
 
 
 \## Cấu trúc thư mục dự án
@@ -132,7 +130,7 @@ Tải mã nguồn:
 
 Bash
 
-git clone \[https://github.com/](https://github.com/)<TruongTuanVi-Dzi>/DoAn\_PhuongPhapTinh\_MATLAB.git
+git clone \[https://github.com/TruongTuanVi-Dzi/DoAn\_THPPT.git]
 
 
 
